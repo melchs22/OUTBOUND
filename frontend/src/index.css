@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: 'Public Sans', sans-serif;
+
+  --color-primary-50: #e6f7ff;
+  --color-primary-100: #bae7ff;
+  --color-primary-200: #91d5ff;
+  --color-primary-300: #69c0ff;
+  --color-primary-400: #40a9ff;
+  --color-primary-500: #1890ff;
+  --color-primary-600: #096dd9;
+  --color-primary-700: #0050b3;
+}
+
+@layer base {
+  body {
+    @apply bg-[#f4f7fa] text-[#262626] antialiased font-sans text-sm;
+  }
+}
+
+.mantis-card {
+  @apply bg-white border border-[#f0f0f0] rounded-lg shadow-sm overflow-hidden transition-all duration-300 hover:shadow-md;
+}
+
+.mantis-nav-item {
+  @apply flex items-center gap-3 px-4 py-2.5 rounded-md transition-colors font-medium;
+}
+
+.mantis-nav-item.active {
+  @apply bg-[#e6f7ff] text-[#1890ff] shadow-[inset_3px_0_0_#1890ff];
+}
+
+.mantis-nav-item:not(.active) {
+  @apply text-[#595959] hover:bg-[#fafafa] hover:text-[#262626];
+}
+
+.btn-primary {
+  @apply bg-[#1890ff] hover:bg-[#40a9ff] text-white px-4 py-2 rounded-md font-medium transition-all active:scale-95 shadow-sm;
+}
